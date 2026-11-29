@@ -1,28 +1,50 @@
-# THE-LAST-THREE-V2
-this is a fixed repo of THE LAST THREE
+# THE LAST THREE
 
--->WASD / Arrow Keys — Move
+A 2D adventure game built with **Godot Engine** and **GDScript**.
 
--->E — Interact and trade
-<img width="578" height="326" alt="Screenshot 2026-10-25 183825" src="https://github.com/user-attachments/assets/f71cd04a-60d2-4027-86ee-00389faf2f83" />
+Explore the world, interact with characters, collect resources, complete quests, and help the cowboy rescue the duck.
 
-#Built With
+## Play the Game
 
-Godot Engine
+[Play THE LAST THREE](https://wnxvra.itch.io/the-last-three)
 
-GDScript
+## Screenshots
 
-#Gameplay
-<img width="580" height="329" alt="Screenshot 2026-10-25 183913" src="https://github.com/user-attachments/assets/e0ce025d-6b8d-464f-969b-b38d76f5db89" />
+![Gameplay Screenshot](https://github.com/user-attachments/assets/f71cd04a-60d2-4027-86ee-00389faf2f83)
 
-Explore the world and interact with characters.
+![Gameplay Screenshot](https://github.com/user-attachments/assets/e0ce025d-6b8d-464f-969b-b38d76f5db89)
 
-Collect gold and trade resources.
+## Controls
 
-Obtain meat, wood, and a seat through quests.
+| Key | Action |
+|---|---|
+| `W` / `A` / `S` / `D` | Move |
+| Arrow Keys | Move |
+| `E` | Interact and trade |
 
-Assemble the boat and help the cowboy rescue the duck.
+## Gameplay
 
-##link to play##
+- Explore the game world and interact with characters.
+- Collect gold and trade resources.
+- Complete quests to obtain meat, wood, and a seat.
+- Gather the required resources to assemble the boat.
+- Help the cowboy rescue the duck.
 
-https://wnxvra.itch.io/the-last-three
+## Built With
+
+- [Godot Engine](https://godotengine.org/)
+- GDScript
+
+## About the Project
+
+THE LAST THREE is an adventure game focused on exploration, resource collection, trading, and quest completion. Players progress through the world by interacting with characters and gathering the items needed to complete their objective.
+
+## Repository
+
+[View the source code on GitHub](https://github.com/spyx011/THE-LAST-THREE-V2)
+
+## Developer
+
+**WNXVRA**
+
+Dream. Build. Create. Conquer.
