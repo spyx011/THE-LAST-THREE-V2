@@ -34,3 +34,7 @@ naa guys find wood and some gold and build a boat with that and then you have a 
 - Complete quests to obtain meat, wood, and a seat.
 - Gather the required resources to assemble the boat.
 - Help the cowboy rescue the duck.
+
+##assets
+- the world asstes i got them from itch-
+https://pixelfrog-assets.itch.io/tiny-swords
