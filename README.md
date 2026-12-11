@@ -2,6 +2,12 @@
 
 A 2D adventure game built with **Godot Engine** and **GDScript**.
 
+and at first i got some collusion problems  and i have no idea about that so i made many things and at last i got that my player is not in the same layer and me be like damm god come!!!
+
+some how while making this game i thought of one story and then into the half i made another story
+
+haa want to play my game->               ^^                     <- yea open the link and press play then you go
+                           https://wnxvra.itch.io/the-last-three 
 naa guys find wood and some gold and build a boat with that and then you have a boat then runnnnn!!
 ## Play the Game
 
