@@ -35,6 +35,6 @@ naa guys find wood and some gold and build a boat with that and then you have a 
 - Gather the required resources to assemble the boat.
 - Help the cowboy rescue the duck.
 
-##assets
-- the world asstes i got them from itch-
+## ASSETS 
+- the world assets i got them from itch-
 https://pixelfrog-assets.itch.io/tiny-swords
