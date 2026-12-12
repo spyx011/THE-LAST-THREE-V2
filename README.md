@@ -4,6 +4,9 @@ A 2D adventure game built with **Godot Engine** and **GDScript**.
 
 and at first i got some collusion problems  and i have no idea about that so i made many things and at last i got that my player is not in the same layer and me be like damm god come!!!
 
+and from the last time i add 6 npc's and before the boat process is not working and i fixed it 
+add some tree's and made the river look cool and the BIG thing is i add a under world go cheak it out
+
 some how while making this game i thought of one story and then into the half i made another story
 
 haa want to play my game->               ^^                     <- yea open the link and press play then you go
